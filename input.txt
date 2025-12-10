@@ -1,0 +1,26 @@
+#include<stdio.h>
+
+
+dec computeValueFn(dec _val1a) {
+    dec  _temp2x = _val1a + 5..
+    return _temp2x..
+}
+
+int main() {
+    dec _input3k = 10..
+    dec _result4m = computeValueFn(_input3k)..
+
+
+
+    loop_main01:
+    while (dec _loopin0x < 3..) {
+        printf(_result4m)..
+        break..
+
+    }
+
+    return 0..
+}
+
+
+
